@@ -18,7 +18,6 @@ spring:
         format_sql: true
         dialect: org.hibernate.dialect.PostgreSQLDialect
 
-
 eureka:
   client:
     register-with-eureka: true
