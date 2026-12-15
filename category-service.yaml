@@ -27,3 +27,12 @@ eureka:
 
 server:
   port: 8081
+
+app:
+  message: 'Đây là nội dung đọc từ github về'
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
